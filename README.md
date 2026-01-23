@@ -1,11 +1,12 @@
 # Sistema-de-Login
+
 Sistema de Login com CustomTkinter
 Este é um projeto de interface gráfica (GUI) simples em Python utilizando a biblioteca CustomTkinter. O sistema simula uma tela de login moderna com validação de credenciais e transição para uma área restrita.
 
 🚀 Funcionalidades
 Interface Moderna: Utiliza o tema escuro (dark mode) nativo do CustomTkinter.
 
-Visualização de Senha: Checkbox para alternar entre mostrar a senha ou ocultá-la com caracteres *.
+Visualização de Senha: Checkbox para alternar entre mostrar a senha ou ocultá-la com caracteres.
 
 Validação de Dados: Sistema de verificação de e-mail e senha.
 
