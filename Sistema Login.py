@@ -7,7 +7,7 @@ ctk.set_default_color_theme("blue")
 # Criação da janela principal (Login)
 app = ctk.CTk()
 app.title("Sistema de Login")
-app.geometry("300x420") # Aumentei um pouco para caber o checkbox
+app.geometry("300x420") 
 app.resizable(False, False)
 
 # Criação das funções de funcionalidades
@@ -32,7 +32,8 @@ def logar():
     email = campo_email.get()
     senha = campo_senha.get()
     
-    if email == "admin" and senha == "1234":
+    # ALTERAÇÃO AQUI: Verificação dos dados solicitados
+    if email == "kawannteste2012@gmail.com" and senha == "teste2012":
         label_aviso.configure(text="Login realizado com sucesso!", text_color="green")
         # Chama a função para abrir a nova janela após 1 segundo (1000ms)
         app.after(1000, abrir_janela_principal)
